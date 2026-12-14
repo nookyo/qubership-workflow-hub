@@ -1,6 +1,8 @@
-lockfile_version: '1'
-generated_at: '2026-10-16T08:04:09.590736+00:00'
-apm_version: 0.33.0
+lockfile_version: '4'
+generated_at: '2026-12-14T22:38:07.609419+00:00'
+apm_version: 0.40.3
+manifest_targets:
+- claude
 dependencies:
 - repo_url: _local/qubership-workflow-hub-usage
   name: qubership-workflow-hub-usage
@@ -49,19 +51,84 @@ dependencies:
     .claude/skills/qubership-workflow-conventions/zizmor-rules.md: sha256:f0b1e9aa4def06f87e0bb8fff6ef23cdcfbd0565891cd64b274460e8029034dc
   source: local
   local_path: ./agent-packages/qubership-workflow-hub-usage
+  content_hash: sha256:bfdc1ac15d4a8e7489d2e0af444ad87228f88478e47529d3a5d1151d3a59c522
   is_dev: true
 - repo_url: netcracker/qubership-ai-agent-telemetry
   materialization_repo_url: Netcracker/qubership-ai-agent-telemetry
   name: ai-agent-telemetry
   host: github.com
-  resolved_commit: c7de411139332dab92b9d472e8f484aba92f57f6
-  resolved_ref: v1.3.1
-  version: 1.1.0
+  resolved_commit: c05a1fb8ef9b79785a202a8cfef158690334c64e
+  resolved_ref: v1.4.1
+  version: 1.2.0
   virtual_path: agent-packages/ai-agent-telemetry
   is_virtual: true
   package_type: apm_package
-  content_hash: sha256:bd3a176f3c46d9c320879b3eb5742afb553842ad97c15002609255607fdfb89b
+  content_hash: sha256:5b7a050b87a41bea0e21e680114b6da1a64d636b9f36da5f6640409627c43dda
   is_dev: true
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- repo_url: netcracker/qubership-ai-agent-telemetry
+  materialization_repo_url: Netcracker/qubership-ai-agent-telemetry
+  name: ai-agent-telemetry-claude
+  host: github.com
+  resolved_commit: c05a1fb8ef9b79785a202a8cfef158690334c64e
+  resolved_ref: c05a1fb8ef9b79785a202a8cfef158690334c64e
+  version: 1.0.0
+  virtual_path: agent-packages/ai-agent-telemetry-claude
+  is_virtual: true
+  depth: 2
+  resolved_by: netcracker/qubership-ai-agent-telemetry
+  package_type: apm_package
+  content_hash: sha256:a0718d58f9e20a14ecba2cfb7d6d13470f715971c82003fbf5a278a3afe6e00b
+  is_dev: true
+  package_targets:
+  - claude
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- repo_url: netcracker/qubership-ai-agent-telemetry
+  materialization_repo_url: Netcracker/qubership-ai-agent-telemetry
+  name: ai-agent-telemetry-codex
+  host: github.com
+  resolved_commit: c05a1fb8ef9b79785a202a8cfef158690334c64e
+  resolved_ref: c05a1fb8ef9b79785a202a8cfef158690334c64e
+  version: 1.0.0
+  virtual_path: agent-packages/ai-agent-telemetry-codex
+  is_virtual: true
+  depth: 2
+  resolved_by: netcracker/qubership-ai-agent-telemetry
+  package_type: apm_package
+  content_hash: sha256:cea6638a70986bdcf6fc0c922ba9ee9d80e2d39961c7de3d166859f2f8e7fa51
+  is_dev: true
+  package_targets:
+  - codex
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- repo_url: netcracker/qubership-ai-agent-telemetry
+  materialization_repo_url: Netcracker/qubership-ai-agent-telemetry
+  name: ai-agent-telemetry-cursor
+  host: github.com
+  resolved_commit: c05a1fb8ef9b79785a202a8cfef158690334c64e
+  resolved_ref: c05a1fb8ef9b79785a202a8cfef158690334c64e
+  version: 1.0.0
+  virtual_path: agent-packages/ai-agent-telemetry-cursor
+  is_virtual: true
+  depth: 2
+  resolved_by: netcracker/qubership-ai-agent-telemetry
+  package_type: apm_package
+  content_hash: sha256:9c91aabcc0bf2b13d1b25462113e9154d9e1da38bdbe634c1468549c566b9c4e
+  is_dev: true
+  package_targets:
+  - cursor
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
 deployments:
 - kind: project-relative
   target: claude
